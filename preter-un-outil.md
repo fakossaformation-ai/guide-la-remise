@@ -13,3 +13,4 @@ Les adhérents peuvent emprunter un outil pour une semaine au plus.
 - Ponceuse orbitale
 - Niveau laser
 - Escabeau 5 marches
+- Ponceuse à bande
